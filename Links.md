@@ -1,0 +1,1 @@
+NMEA sentences: http://aprs.gids.nl/nmea/#gga
